@@ -1,0 +1,5 @@
+dist/
+firebase-debug*.log
+.firebase/
+
+source/archive/

@@ -1,0 +1,51 @@
+<div class="illustration">
+  <div class="phone" aria-hidden="true">
+    <div class="screen">
+      <svg class="map" viewBox="0 0 220 450" preserveAspectRatio="xMidYMid slice">
+        <defs>
+          <pattern id="roads" width="95" height="112" patternUnits="userSpaceOnUse" patternTransform="rotate(27)">
+            <path stroke="#81b69f" opacity=".22" stroke-width="2" d="M0 2H95M2 0V112M34 0V72H95M66 2V112M0 38H66M0 92H66"/>
+          </pattern>
+          <linearGradient id="route" x2="0" y2="1">
+            <stop stop-color="#d6ffbc"/><stop offset="1" stop-color="#57ebbd"/>
+          </linearGradient>
+        </defs>
+        <path fill="#286654" stroke="none" d="M0 50 68 84 29 160 0 146ZM220 242 181 221 157 269 220 304Z"/>
+        <rect width="220" height="450" fill="url(#roads)" stroke="none"/>
+        <path d="M-10 230Q75 184 72 102T140-15M-10 75 235 200M15 460 235 28M-20 258 240 390" stroke="#46826f" stroke-width="5"/>
+        <path d="M-20 409C78 390 35 300 120 310S150 374 240 304" stroke="#092f32" stroke-width="32"/>
+        <defs><path id="trip" d="M63 288 108 200Q111 194 117 197L145 211Q151 214 154 208L181 155Q184 149 178 146L123 118"/></defs>
+        <use href="#trip" stroke="#133b30" stroke-width="11"/>
+        <use href="#trip" stroke="url(#route)" stroke-width="5"/>
+        <circle cx="123" cy="118" r="7" fill="#16493c" stroke="#deffce" stroke-width="4"/>
+        <g class="marker">
+          <circle r="26" fill="#52fcca" opacity=".22" stroke="none"/>
+          <circle r="15" fill="#84fcce" stroke="#134537" stroke-width="3"/>
+          <path d="M9 0-6-6-3 0-6 6Z" fill="#134537" stroke="#134537"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="audio" aria-hidden="true">
+    <svg viewBox="0 0 176 52">
+      <circle cx="26" cy="26" r="24" fill="#11664e" stroke="none"/>
+      <g stroke="#fff" stroke-width="2">
+        <rect x="22" y="13" width="8" height="16" rx="4"/>
+        <path d="M17 25a9 9 0 0 0 18 0M26 34v5m-4 0h8"/>
+      </g>
+      <g class="wave" stroke-width="3">
+        <path d="M64 24v4M94 22v8M124 23v6M154 21v10"/>
+        <path d="M70 19v14M100 15v22M130 19v14M160 24v4"/>
+        <path d="M76 12v28M106 10v32M136 14v24M166 23v6"/>
+        <path d="M82 8v36M112 4v44M142 9v34"/>
+        <path d="M88 17v18M118 17v18M148 18v16"/>
+      </g>
+    </svg>
+  </div>
+  <button class="motion-toggle" hidden aria-label="Pause illustration">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path class="pause" d="M9 6v12m6-12v12" stroke-width="3"/>
+      <path class="play" d="M8 5v14l11-7Z" fill="currentColor"/>
+    </svg>
+  </button>
+</div>

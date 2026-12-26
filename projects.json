@@ -1,0 +1,165 @@
+[
+  {
+    "filter": "Communication",
+    "title": "Real-time communication",
+    "challenge": "When someone answers a call using the phone’s native controls, the Flutter screen needs to show the active call instead of continuing to ring.",
+    "contributions": [
+      "Audio & video calls",
+      "Zego UI customization",
+      "WebSockets",
+      "Native call handling"
+    ],
+    "apps": [
+      {
+        "name": "Vibez",
+        "tagline": "Social discovery and video profiles",
+        "slug": "vibez",
+        "play": "https://play.google.com/store/apps/details?id=com.vibez.date&hl=en_IN",
+        "contributions": [],
+        "hidden": false
+      },
+      {
+        "name": "Evidam",
+        "tagline": "Dating and chat",
+        "slug": "evidam",
+        "play": "https://play.google.com/store/apps/details?id=com.evidam.app&hl=en_IN",
+        "contributions": [],
+        "hidden": false
+      },
+      {
+        "name": "4FunTalk",
+        "tagline": "Emotional support through calls",
+        "slug": "4funtalk",
+        "play": "https://play.google.com/store/apps/details?id=com.funtalk.app&hl=en_IN",
+        "contributions": [
+          "Call architecture"
+        ],
+        "hidden": false
+      }
+    ],
+    "work": "I fixed issues in native call handling and extensively customized Zego’s prebuilt call interface.",
+    "featured": true
+  },
+  {
+    "filter": "Mobility",
+    "title": "Mobility & location services",
+    "challenge": "A rider needs a current position even when the driver switches apps. Frequent GPS updates come at a cost to battery life.",
+    "contributions": [
+      "Live ride tracking",
+      "GPS",
+      "Maps",
+      "Background tracking"
+    ],
+    "apps": [
+      {
+        "name": "Aotoza",
+        "tagline": "Ride booking and real-time tracking",
+        "slug": "aotoza",
+        "play": "https://play.google.com/store/apps/details?id=com.icloud9digital.autoza&hl=en_IN",
+        "apple": "https://apps.apple.com/in/app/aotoza/id6749347118",
+        "contributions": [],
+        "hidden": false
+      }
+    ],
+    "work": "I worked on live ride tracking with GPS, map views and background location updates."
+  },
+  {
+    "filter": "Sports & events",
+    "title": "Live sports & event systems",
+    "challenge": "After a reconnect, an older update can arrive after a newer one. The scoreboard or queue needs to keep showing the latest state.",
+    "contributions": [
+      "Live scoring",
+      "Queue management",
+      "WebSockets",
+      "Custom ad integration"
+    ],
+    "apps": [
+      {
+        "name": "My Football Pro",
+        "tagline": "Tournament hosting and live scores",
+        "slug": "my-football-pro",
+        "play": "https://play.google.com/store/apps/details?id=com.myfootballpro.football&hl=en_IN",
+        "apple": "https://apps.apple.com/in/app/my-football-pro/id6785481095",
+        "contributions": [],
+        "hidden": false
+      },
+      {
+        "name": "Q-IN-APP",
+        "tagline": "Event queue management",
+        "slug": "q-in-app",
+        "play": "https://play.google.com/store/apps/details?id=com.icloud9digital.live_queue",
+        "contributions": [],
+        "hidden": false
+      }
+    ],
+    "work": "I worked on live scores, event queues and WebSocket updates, and integrated custom ads."
+  },
+  {
+    "filter": "Commerce",
+    "title": "E-commerce & on-demand services",
+    "challenge": "If a connection drops after payment, a customer needs to know whether the booking went through before trying again.",
+    "contributions": [
+      "Bookings",
+      "Payments",
+      "API integration"
+    ],
+    "apps": [
+      {
+        "name": "Echandha",
+        "tagline": "Beauty, fashion and everyday essentials",
+        "slug": "echandha",
+        "play": "https://play.google.com/store/apps/details?id=com.echandha.store&hl=en_IN",
+        "apple": "https://apps.apple.com/in/app/echandha/id6758503949",
+        "contributions": [],
+        "hidden": false
+      },
+      {
+        "name": "Fish FM",
+        "slug": "fish-fm",
+        "tagline": "Fresh fish and meat delivery",
+        "play": "https://play.google.com/store/apps/details?id=com.fishfm.app&hl=en_IN",
+        "contributions": [],
+        "hidden": false
+      },
+      {
+        "name": "Zillam",
+        "tagline": "Home and office repair services",
+        "slug": "zillam",
+        "play": "https://play.google.com/store/apps/details?id=com.icloud9digital.zillam.app&hl=en_IN",
+        "contributions": [],
+        "hidden": false
+      },
+      {
+        "name": "My City Service",
+        "tagline": "Home service booking",
+        "slug": "my-city-service",
+        "play": "https://play.google.com/store/apps/details?id=com.myapp.sservices&hl=en_IN",
+        "apple": "https://apps.apple.com/in/app/my-city-service/id6761624595",
+        "contributions": [],
+        "hidden": false
+      }
+    ],
+    "work": "I integrated APIs for shopping and on-demand services, including work on bookings and payments."
+  },
+  {
+    "filter": "Warranty",
+    "title": "Warranty & financial services",
+    "challenge": "If a connection drops during a claim, customers need to know which documents arrived and which to send again.",
+    "contributions": [
+      "Document uploads",
+      "Authentication",
+      "Claims"
+    ],
+    "apps": [
+      {
+        "name": "AGW",
+        "tagline": "Australian Global Warranty",
+        "slug": "agw",
+        "play": "https://play.google.com/store/apps/details?id=com.agfaus.agw&hl=en_IN",
+        "contributions": [],
+        "hidden": false
+      }
+    ],
+    "work": "I contributed to the warranty claims process, from signing in to uploading supporting documents."
+  }
+]
