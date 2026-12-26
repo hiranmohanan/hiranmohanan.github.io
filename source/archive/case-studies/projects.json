@@ -1,0 +1,691 @@
+[
+  {
+    "name": "Aotoza",
+    "category": "Mobility",
+    "tagline": "Ride booking and real-time tracking",
+    "description": "Driver matching, background location, trip management, notifications and native Android integration.",
+    "slug": "aotoza",
+    "topic": "Background tracking",
+    "question": "When a rider switches apps, how can trip updates stay timely without draining the battery? Consider how location accuracy and update frequency should change between waiting for a driver and travelling.",
+    "screenshots": [
+      {
+        "file": "aotoza-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1388,
+        "alt": "Aotoza — Launch screen"
+      },
+      {
+        "file": "aotoza-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1388,
+        "alt": "Aotoza — Map with nearby autos and taxis"
+      },
+      {
+        "file": "aotoza-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1388,
+        "alt": "Aotoza — Vehicle availability and driver queue"
+      },
+      {
+        "file": "aotoza-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1388,
+        "alt": "Aotoza — Incoming ride request with pickup and destination"
+      },
+      {
+        "file": "aotoza-apple-1.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1298,
+        "alt": "Aotoza — Launch screen"
+      },
+      {
+        "file": "aotoza-apple-2.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1298,
+        "alt": "Aotoza — Map with nearby autos and taxis"
+      },
+      {
+        "file": "aotoza-apple-3.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1298,
+        "alt": "Aotoza — Vehicle availability and driver queue"
+      },
+      {
+        "file": "aotoza-apple-4.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1298,
+        "alt": "Aotoza — Incoming ride request with pickup and destination"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.icloud9digital.autoza&hl=en_IN",
+    "apple": "https://apps.apple.com/in/app/aotoza/id6749347118"
+  },
+  {
+    "name": "Zillam",
+    "category": "Services",
+    "tagline": "Home and office repair services",
+    "description": "Service booking, user management, navigation and location tracking.",
+    "slug": "zillam",
+    "topic": "Location and booking",
+    "question": "A customer may book a service for an address other than their current location. How should the booking screen distinguish the service address from the position used for navigation?",
+    "screenshots": [
+      {
+        "file": "zillam-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Zillam — Welcome and sign-in options"
+      },
+      {
+        "file": "zillam-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Zillam — Account registration"
+      },
+      {
+        "file": "zillam-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Zillam — Home and repair service categories"
+      },
+      {
+        "file": "zillam-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Zillam — Upcoming and completed appointments"
+      },
+      {
+        "file": "zillam-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Zillam — Service appointment form"
+      },
+      {
+        "file": "zillam-play-6.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Zillam — Account and settings menu"
+      },
+      {
+        "file": "zillam-play-7.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Zillam — Service selection and bookings"
+      },
+      {
+        "file": "zillam-play-8.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Zillam — Password sign-in"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.icloud9digital.zillam.app&hl=en_IN"
+  },
+  {
+    "name": "My Football Pro",
+    "category": "Sports",
+    "tagline": "Tournament hosting and live scores",
+    "description": "Match timelines, player statistics, tournament brackets and real-time updates.",
+    "slug": "my-football-pro",
+    "topic": "Live match data",
+    "question": "A corrected goal can affect the score, the match timeline and player statistics. How can the app keep those views consistent when updates arrive out of order?",
+    "screenshots": [
+      {
+        "file": "my-football-pro-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "My Football Pro — Football Pro launch screen"
+      },
+      {
+        "file": "my-football-pro-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "My Football Pro — Match and tournament dashboard"
+      },
+      {
+        "file": "my-football-pro-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "My Football Pro — Live score and match details"
+      },
+      {
+        "file": "my-football-pro-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "My Football Pro — Tournament standings"
+      },
+      {
+        "file": "my-football-pro-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "My Football Pro — Player request notifications"
+      },
+      {
+        "file": "my-football-pro-apple-1.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My Football Pro — Football Pro launch screen"
+      },
+      {
+        "file": "my-football-pro-apple-2.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My Football Pro — Match and tournament dashboard"
+      },
+      {
+        "file": "my-football-pro-apple-3.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My Football Pro — Player requests"
+      },
+      {
+        "file": "my-football-pro-apple-4.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My Football Pro — Tournament management"
+      },
+      {
+        "file": "my-football-pro-apple-5.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My Football Pro — Live score and match updates"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.myfootballpro.football&hl=en_IN",
+    "apple": "https://apps.apple.com/in/app/my-football-pro/id6785481095"
+  },
+  {
+    "name": "Vibez",
+    "category": "Communication",
+    "tagline": "Social discovery and video profiles",
+    "description": "Audio and video calling workflows for real-time conversations.",
+    "slug": "vibez",
+    "topic": "Audio interruptions",
+    "question": "What should happen to the microphone and the call screen when another app takes control of audio during a call?",
+    "screenshots": [
+      {
+        "file": "vibez-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Vibez — Welcome screen"
+      },
+      {
+        "file": "vibez-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Vibez — Discover profiles and interests"
+      },
+      {
+        "file": "vibez-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "Vibez — Instant audio and video call options"
+      },
+      {
+        "file": "vibez-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "Vibez — Incoming video call"
+      },
+      {
+        "file": "vibez-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Vibez — Video profile grid"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.vibez.date&hl=en_IN"
+  },
+  {
+    "name": "Evidam",
+    "category": "Communication",
+    "tagline": "Dating and chat",
+    "description": "Audio and video calling workflows for real-time conversations.",
+    "slug": "evidam",
+    "topic": "Camera access",
+    "question": "How can a video call make camera permissions understandable and keep audio controls accessible when the camera is unavailable?",
+    "screenshots": [
+      {
+        "file": "evidam-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Evidam — Welcome screen"
+      },
+      {
+        "file": "evidam-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Evidam — Connection requests"
+      },
+      {
+        "file": "evidam-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "Evidam — Connecting a call"
+      },
+      {
+        "file": "evidam-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "Evidam — Coin top-up options"
+      },
+      {
+        "file": "evidam-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Evidam — Profile settings"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.evidam.app&hl=en_IN"
+  },
+  {
+    "name": "4FunTalk",
+    "category": "Communication",
+    "tagline": "Emotional support through calls",
+    "description": "Contributed to architecture development for a reliable calling experience.",
+    "slug": "4funtalk",
+    "topic": "Call state",
+    "question": "A remote hang-up and a local answer can happen almost simultaneously. Which event should determine the final call state, and how should the interface reflect it?",
+    "screenshots": [
+      {
+        "file": "4funtalk-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "4FunTalk — Audio call controls"
+      },
+      {
+        "file": "4funtalk-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "4FunTalk — Listener profiles"
+      },
+      {
+        "file": "4funtalk-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "4FunTalk — Call options and rates"
+      },
+      {
+        "file": "4funtalk-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "4FunTalk — Social connection introduction"
+      },
+      {
+        "file": "4funtalk-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "4FunTalk — Recent call history"
+      },
+      {
+        "file": "4funtalk-play-6.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "4FunTalk — Multilingual support introduction"
+      },
+      {
+        "file": "4funtalk-play-7.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "4FunTalk — Open conversation introduction"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.funtalk.app&hl=en_IN"
+  },
+  {
+    "name": "AGW",
+    "category": "Warranty",
+    "tagline": "Australian Global Warranty",
+    "description": "Onboarding, document uploads, policy renewal and claims workflows.",
+    "slug": "agw",
+    "topic": "Document uploads",
+    "question": "How should an interrupted upload be presented so a policyholder can retry without submitting the same document twice?",
+    "screenshots": [
+      {
+        "file": "agw-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "AGW — Warranty welcome screen"
+      },
+      {
+        "file": "agw-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "AGW — Car and electronics warranty dashboard"
+      },
+      {
+        "file": "agw-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "AGW — Vehicle details"
+      },
+      {
+        "file": "agw-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "AGW — Claim status list"
+      },
+      {
+        "file": "agw-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "AGW — Active and expired policies"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.agfaus.agw&hl=en_IN"
+  },
+  {
+    "name": "My City Service",
+    "category": "Services",
+    "tagline": "Home service booking",
+    "description": "Home service booking application.",
+    "slug": "my-city-service",
+    "topic": "Booking feedback",
+    "question": "If connectivity drops after a booking request, how can the app help a customer check whether the booking went through before trying again?",
+    "screenshots": [
+      {
+        "file": "my-city-service-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "My City Service — Launch screen"
+      },
+      {
+        "file": "my-city-service-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "My City Service — Home service dashboard"
+      },
+      {
+        "file": "my-city-service-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "My City Service — Service categories"
+      },
+      {
+        "file": "my-city-service-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "My City Service — Service packages and deals"
+      },
+      {
+        "file": "my-city-service-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "My City Service — Bookings and rewards"
+      },
+      {
+        "file": "my-city-service-apple-1.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My City Service — Service packages and deals"
+      },
+      {
+        "file": "my-city-service-apple-2.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My City Service — Bookings and rewards"
+      },
+      {
+        "file": "my-city-service-apple-3.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My City Service — Home service dashboard"
+      },
+      {
+        "file": "my-city-service-apple-4.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My City Service — Launch screen"
+      },
+      {
+        "file": "my-city-service-apple-5.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "My City Service — Service categories"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.myapp.sservices&hl=en_IN",
+    "apple": "https://apps.apple.com/in/app/my-city-service/id6761624595"
+  },
+  {
+    "name": "Fish FM",
+    "slug": "fish-fm",
+    "category": "Delivery",
+    "tagline": "Fresh fish and meat delivery",
+    "description": "Fish FM lets customers order seafood and meat for home delivery.",
+    "topic": "Delivery windows",
+    "question": "How should checkout handle a delivery slot that becomes unavailable while a customer is choosing items?",
+    "screenshots": [
+      {
+        "file": "fish-fm-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Fish FM — Launch screen"
+      },
+      {
+        "file": "fish-fm-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Fish FM — Seafood delivery dashboard"
+      },
+      {
+        "file": "fish-fm-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "Fish FM — Product categories"
+      },
+      {
+        "file": "fish-fm-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "Fish FM — Available cuts and prices"
+      },
+      {
+        "file": "fish-fm-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Fish FM — Product details and checkout"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.fishfm.app&hl=en_IN"
+  },
+  {
+    "name": "Q-IN-APP",
+    "category": "Events",
+    "tagline": "Event queue management",
+    "description": "Hassle-free event queue management solution.",
+    "slug": "q-in-app",
+    "topic": "Queue status",
+    "question": "When attendees return to the app after a connection loss, how can they tell whether their queue position is current?",
+    "screenshots": [
+      {
+        "file": "q-in-app-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1147,
+        "alt": "Q-IN-APP — Create or join a queue"
+      },
+      {
+        "file": "q-in-app-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1147,
+        "alt": "Q-IN-APP — Scan a QR code to check in"
+      },
+      {
+        "file": "q-in-app-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1147,
+        "alt": "Q-IN-APP — Queue controls for the current token"
+      },
+      {
+        "file": "q-in-app-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1147,
+        "alt": "Q-IN-APP — Live wait time and token status"
+      },
+      {
+        "file": "q-in-app-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1147,
+        "alt": "Q-IN-APP — Turn notification"
+      },
+      {
+        "file": "q-in-app-play-6.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1147,
+        "alt": "Q-IN-APP — Scheduled queue dashboard"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.icloud9digital.live_queue"
+  },
+  {
+    "name": "Echandha",
+    "category": "Shopping",
+    "tagline": "Beauty, fashion and everyday essentials",
+    "description": "Shoppers can browse categories, compare products, apply coupons at checkout and track orders.",
+    "slug": "echandha",
+    "topic": "Coupon feedback",
+    "question": "If a cart change makes a coupon ineligible, how can checkout explain the new total before the shopper pays?",
+    "screenshots": [
+      {
+        "file": "echandha-play-1.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Echandha — Launch screen with the Echandha logo"
+      },
+      {
+        "file": "echandha-play-2.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Echandha — Storefront with cosmetics categories and featured offers"
+      },
+      {
+        "file": "echandha-play-3.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "Echandha — Lip colour product page with photos, price and stock status"
+      },
+      {
+        "file": "echandha-play-4.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1137,
+        "alt": "Echandha — Checkout with delivery address, coupon and payment summary"
+      },
+      {
+        "file": "echandha-play-5.webp",
+        "store": "play",
+        "width": 640,
+        "height": 1138,
+        "alt": "Echandha — Order history with fulfilment status"
+      },
+      {
+        "file": "echandha-apple-1.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "Echandha — Launch screen with the Echandha logo"
+      },
+      {
+        "file": "echandha-apple-2.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "Echandha — Storefront with cosmetics categories and featured offers"
+      },
+      {
+        "file": "echandha-apple-3.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "Echandha — Lip colour product page with photos, price and stock status"
+      },
+      {
+        "file": "echandha-apple-4.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "Echandha — Checkout with delivery address, coupon and payment summary"
+      },
+      {
+        "file": "echandha-apple-5.webp",
+        "store": "apple",
+        "width": 600,
+        "height": 1299,
+        "alt": "Echandha — Order history with fulfilment status"
+      }
+    ],
+    "play": "https://play.google.com/store/apps/details?id=com.echandha.store&hl=en_IN",
+    "apple": "https://apps.apple.com/in/app/echandha/id6758503949"
+  }
+]
